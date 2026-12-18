@@ -20,4 +20,3 @@ python -m venv venv
 pip install -r requirements.txt
 python -m app.main
 ```
-"@ | Set-Content -Encoding UTF8 README.md
